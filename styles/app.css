@@ -1142,17 +1142,20 @@ main {
   fill: none;
   stroke-width: 2;
 }
-/* The fan spins up: a slow start that winds up over 4s (outer group), then
-   flat out at top speed for good (inner group). */
-.fan .spin-up,
+/* The fan runs in a 10s cycle: winds up over 4s, runs flat out for 2s, winds
+   down to a stop over 2.5s, rests, and starts again. The easing at each join
+   matches speeds so it never jerks. Every stop is a whole number of turns. */
 .fan .blades {
   transform-box: view-box;
   transform-origin: 12px 12px;
+  animation: fan-cycle 10s infinite;
 }
-.fan .spin-up { animation: fan-spin-up 4s cubic-bezier(0.5, 0, 0.9, 0.7) forwards; }
-.fan .blades { animation: fan-spin 0.14s linear 4s infinite; }
-@keyframes fan-spin-up { to { transform: rotate(3600deg); } }
-@keyframes fan-spin { to { transform: rotate(360deg); } }
+@keyframes fan-cycle {
+  0% { transform: rotate(0deg); animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.7); }
+  40% { transform: rotate(3600deg); animation-timing-function: linear; }
+  60% { transform: rotate(9000deg); animation-timing-function: cubic-bezier(0.2, 0.42, 0.4, 1); }
+  85%, 100% { transform: rotate(12240deg); }
+}
 
 /* "Pick a font." Each answer is set in the font it names. */
 [data-question='whim-font'] [data-option='serif'] .answer-label {

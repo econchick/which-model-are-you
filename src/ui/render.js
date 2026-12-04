@@ -46,11 +46,11 @@ const ICONS = {
   fan: `<svg class="icon-anim fan" role="img" aria-label="whirring fan" viewBox="0 0 24 24">
     <rect class="frame" x="1" y="1" width="22" height="22" rx="4" />
     <circle class="frame" cx="12" cy="12" r="9.2" />
-    <g class="spin-up"><g class="blades">
+    <g class="blades">
       <path d="M12 12 C8.5 10 7.5 4.5 11.5 3.8 C15.5 3.5 15.5 8.5 12 12 Z" />
       <path d="M12 12 C8.5 10 7.5 4.5 11.5 3.8 C15.5 3.5 15.5 8.5 12 12 Z" transform="rotate(120 12 12)" />
       <path d="M12 12 C8.5 10 7.5 4.5 11.5 3.8 C15.5 3.5 15.5 8.5 12 12 Z" transform="rotate(240 12 12)" />
-    </g></g>
+    </g>
     <circle cx="12" cy="12" r="1.6" />
   </svg>`,
 };
