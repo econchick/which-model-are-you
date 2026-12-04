@@ -140,11 +140,11 @@ Your Wi-Fi [wifi] is b0rked. What do you do?
 - call | Call your friend. They’re in software, so surely they can help, right? | terse -0.3, solitary -0.5
 
 ## core-weekend [core]
-A neighbor asks how your weekend was. The elevator ride is four floors.
+A neighbor asks how your weekend was. The elevator ride is 4 floors.
 
 - fine | "Good, thanks." Move on. | terse 0.6, earnest -0.2
 - saga | The full saga, continued into the hallway | terse -0.75, earnest 0.3, solitary -0.3
-- detail | One perfect detail, timed to the doors opening | rigor -0.35, terse 0.25, speed -0.2
+- detail | One great story, with the punchline timed to the doors opening | rigor -0.35, terse 0.25, speed -0.2
 - return | Turn it around and ask about theirs | earnest -0.2, solitary -0.55 | tags: mirror
 
 ## core-upset [core]
