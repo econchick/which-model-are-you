@@ -135,7 +135,7 @@ A friend asks you to look over their dating profile.
 Your Wi-Fi [wifi] is b0rked. What do you do?
 
 - theory | You have a theory, let’s see if it works… | rigor 0.5, speed -0.3, solitary 0.3
-- router | You know it’s the router. Unplug it, count to ten. | rigor -0.4, speed 0.6, earnest -0.2
+- router | You know it’s the router. Unplug it, count to 10. | rigor -0.4, speed 0.6, earnest -0.2
 - buy | Buy a new router. Problem solved. | terse 0.4, speed 0.4, earnest -0.3, solitary 0.3
 - call | Call your friend. They’re in software, so surely they can help, right? | terse -0.3, solitary -0.5
 
