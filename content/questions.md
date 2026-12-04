@@ -143,7 +143,7 @@ Your Wi-Fi [wifi] is b0rked. What do you do?
 A neighbor asks how your weekend was. The elevator ride is 4 floors.
 
 - fine | "Good, thanks." Move on. | terse 0.6, earnest -0.2
-- saga | The full saga, continued into the hallway | terse -0.75, earnest 0.3, solitary -0.3
+- saga | You’re still recounting it as they unlock their front door. | terse -0.75, earnest 0.3, solitary -0.3
 - detail | Tell one great story. Land the punchline as the doors open. | rigor -0.35, terse 0.25, speed -0.2
 - return | Turn it around and ask about theirs | earnest -0.2, solitary -0.55 | tags: mirror
 
