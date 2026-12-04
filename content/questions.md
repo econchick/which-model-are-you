@@ -132,7 +132,7 @@ A friend asks you to look over their dating profile.
 - interview | Sit them down and ask questions. Their answers become the profile. | rigor -0.3, speed -0.2, earnest 0.3, solitary -0.5
 
 ## core-broken [core]
-Your Wi-Fi is b0rked. What do you do?
+Your Wi-Fi [wifi] is b0rked. What do you do?
 
 - theory | You have a theory, let’s see if it works… | rigor 0.5, speed -0.3, solitary 0.3
 - router | You know it’s the router. Unplug it, count to ten. | rigor -0.4, speed 0.6, earnest -0.2
@@ -256,7 +256,7 @@ Pick a font.
 - default | Arial. It was already set to that. | speed 0.28, earnest 0.16 | tags: default
 
 ## whim-hum [whimsy]
-Something under your desk has started humming.
+Something under your desk has started humming. [fan]
 
 - fans | That's the fans. Just let it think. | speed -0.22, solitary 0.28 | tags: local
 - unplug | Unplug things one by one until it stops | rigor 0.28, terse 0.16

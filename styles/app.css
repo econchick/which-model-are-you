@@ -1118,6 +1118,37 @@ main {
   30% { opacity: 1; transform: translateY(-0.18em); }
 }
 
+/* Small animated icons inside a question prompt. */
+.icon-anim {
+  width: 1.05em;
+  height: 1.05em;
+  vertical-align: -0.12em;
+  fill: var(--ink);
+  stroke: var(--ink);
+  stroke-linecap: round;
+}
+.wifi .bar {
+  fill: none;
+  stroke-width: 2.6;
+  opacity: 0.18;
+}
+.wifi .bar-1 { animation: wifi-bar-1 2.6s ease-in-out infinite; }
+.wifi .bar-2 { animation: wifi-bar-2 2.6s ease-in-out infinite; }
+.wifi .bar-3 { animation: wifi-bar-3 2.6s ease-in-out infinite; }
+@keyframes wifi-bar-1 { 0%, 8% { opacity: 0.18; } 14%, 62% { opacity: 1; } 70%, 100% { opacity: 0.18; } }
+@keyframes wifi-bar-2 { 0%, 22% { opacity: 0.18; } 28%, 62% { opacity: 1; } 70%, 100% { opacity: 0.18; } }
+@keyframes wifi-bar-3 { 0%, 36% { opacity: 0.18; } 42%, 62% { opacity: 1; } 70%, 100% { opacity: 0.18; } }
+.fan .frame {
+  fill: none;
+  stroke-width: 2;
+}
+.fan .blades {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+  animation: fan-spin 0.9s linear infinite;
+}
+@keyframes fan-spin { to { transform: rotate(360deg); } }
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

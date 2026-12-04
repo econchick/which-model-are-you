@@ -31,10 +31,31 @@ const prose = (text) =>
     )
     .join('');
 
-/** The `[typing]` marker in a question becomes a chat bubble of animated typing dots. */
-const TYPING =
-  '<span class="typing" role="img" aria-label="typing…"><i></i><i></i><i></i></span>';
-const promptHtml = (text) => escape(text).replace(/\[typing\]/g, TYPING);
+/**
+ * Little animated icons a question prompt can drop in by name, like `[typing]`.
+ * Each one is decorative fun with a spoken label for screen readers.
+ */
+const ICONS = {
+  typing: '<span class="typing" role="img" aria-label="typing…"><i></i><i></i><i></i></span>',
+  wifi: `<svg class="icon-anim wifi" role="img" aria-label="Wi-Fi signal dropping" viewBox="0 0 24 24">
+    <circle cx="12" cy="19" r="1.8" />
+    <path class="bar bar-1" d="M8.46 15.46 A5 5 0 0 1 15.54 15.46" />
+    <path class="bar bar-2" d="M5.64 12.64 A9 9 0 0 1 18.36 12.64" />
+    <path class="bar bar-3" d="M2.81 9.81 A13 13 0 0 1 21.19 9.81" />
+  </svg>`,
+  fan: `<svg class="icon-anim fan" role="img" aria-label="whirring fan" viewBox="0 0 24 24">
+    <rect class="frame" x="1" y="1" width="22" height="22" rx="4" />
+    <circle class="frame" cx="12" cy="12" r="9.2" />
+    <g class="blades">
+      <path d="M12 12 C8.5 10 7.5 4.5 11.5 3.8 C15.5 3.5 15.5 8.5 12 12 Z" />
+      <path d="M12 12 C8.5 10 7.5 4.5 11.5 3.8 C15.5 3.5 15.5 8.5 12 12 Z" transform="rotate(120 12 12)" />
+      <path d="M12 12 C8.5 10 7.5 4.5 11.5 3.8 C15.5 3.5 15.5 8.5 12 12 Z" transform="rotate(240 12 12)" />
+    </g>
+    <circle cx="12" cy="12" r="1.6" />
+  </svg>`,
+};
+const promptHtml = (text) =>
+  escape(text).replace(/\[(\w+)\]/g, (match, name) => ICONS[name] ?? match);
 
 /** A label that's nothing but emoji, like 🍞: it's the whole answer, so it's shown big. */
 const EMOJI_ONLY = /^(?:\p{Extended_Pictographic}|\p{Emoji_Modifier}|\u200d|\ufe0f|\s)+$/u;
