@@ -87,9 +87,9 @@ Mid-argument, your friend suddenly says "you're absolutely right." You were mayb
 Monday's standup starts with an icebreaker: "Coffee or tea?"
 
 - coffee | "Coffee." | terse 0.8, speed 0.3, solitary 0.2
-- saga | Coffee before ten, tea after, and then there's the oat milk situation | rigor -0.3, terse -0.7, earnest -0.2
+- saga | Coffee before 10am, tea after, and then there's the oat milk situation | rigor -0.3, terse -0.7, earnest -0.2
 - pass | "Coffee," then hand it to the next person by name | rigor 0.5, terse 0.2, earnest 0.3
-- binary | Point out that it's a false binary | terse -0.3, speed -0.5, earnest -0.3
+- binary | Point out that it's a false binary. Hot chocolate exists. | terse -0.3, speed -0.5, earnest -0.3
 
 ## core-salt [core]
 At family dinner, your uncle asks, "Can you pass the salt?"
