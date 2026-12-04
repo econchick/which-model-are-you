@@ -29,7 +29,7 @@ Bump `version` whenever you edit questions (or change how they're drawn, in
 `src/core/select.js`), so old share links don't replay against a pool that
 changed under them.
 
-version: 24
+version: 25
 
 <!-- Openers — question 1. Easy to answer, sets the tone. -->
 
@@ -292,12 +292,12 @@ Last one. How do you end a work presentation?
 - hold | You don’t. Someone has to tell you you’re out of time. | rigor -0.45, terse -0.3, speed -0.3
 
 ## close-note [closer]
-Last one. You find a note you wrote to yourself a year ago.
+Last one. Open your phone’s Notes app. What’s in there?
 
-- plan | A plan. You followed it. | rigor 0.4, earnest 0.3
-- drawing | A drawing. No idea why. | rigor -0.5, earnest -0.4, solitary 0.3
-- essay | Three pages. You read every one. | terse -0.6, speed -0.4
-- blank | It is blank. That tracks. | terse 0.3, earnest -0.4, solitary 0.4
+- todo | A to-do list, every item checked off | rigor 0.4, earnest 0.3
+- bands | Band names. Lots of band names. | rigor -0.5, earnest -0.4, solitary 0.3
+- rant | A 2,000-word rant you never sent | terse -0.6, speed -0.4
+- eggs | One note. It says “eggs.” | terse 0.3, earnest -0.4, solitary 0.4
 
 <!-- Follow-ups. Never drawn at random; only reached by the answer that
      unlocks them.
