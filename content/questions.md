@@ -29,7 +29,7 @@ Bump `version` whenever you edit questions (or change how they're drawn, in
 `src/core/select.js`), so old share links don't replay against a pool that
 changed under them.
 
-version: 26
+version: 27
 
 <!-- Openers — question 1. Easy to answer, sets the tone. -->
 
@@ -124,12 +124,12 @@ A friend asks you to look over their dating profile.
 - interview | Sit them down and ask questions. Their answers become the profile. | rigor -0.3, speed -0.2, earnest 0.3, solitary -0.5
 
 ## core-broken [core]
-Something is broken, and you have a theory.
+Your Wi-Fi is b0rked. What do you do?
 
-- test | Test the theory before telling anyone | rigor 0.5, speed -0.3, solitary 0.3
-- gun | "Found the smoking gun." You haven't tested it. | rigor -0.4, speed 0.6, earnest -0.2
-- rebuild | Rebuild the whole thing. The theory can't hurt you there. | terse -0.2, speed -0.3, solitary 0.6
-- call | Get someone on a call and think out loud | terse -0.3, solitary -0.5
+- theory | You have a theory. Time to test it. | rigor 0.5, speed -0.3, solitary 0.3
+- router | You know it’s the router. Unplug it, count to ten. | rigor -0.4, speed 0.6, earnest -0.2
+- buy | Buy a new router. Problem solved. | terse 0.4, speed 0.4, earnest -0.3, solitary 0.3
+- call | Call your friend. They’re in software, so surely they can help, right? | terse -0.3, solitary -0.5
 
 ## core-weekend [core]
 A neighbor asks how your weekend was. The elevator ride is four floors.
