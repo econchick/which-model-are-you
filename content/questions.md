@@ -29,7 +29,7 @@ Bump `version` whenever you edit questions (or change how they're drawn, in
 `src/core/select.js`), so old share links don't replay against a pool that
 changed under them.
 
-version: 25
+version: 26
 
 <!-- Openers — question 1. Easy to answer, sets the tone. -->
 
@@ -186,7 +186,6 @@ The recipe says to let the lasagna rest for 20 minutes. It smells incredible.
 - twelve | Twelve is basically twenty | rigor -0.5, speed 0.5
 - why | Look up why it needs to rest | rigor 0.28, speed -0.5, solitary 0.2
 - improvise | You stopped reading the recipe four steps ago | rigor -0.6, earnest -0.3, solitary 0.3
-unlocks: improvise -> follow-improvise
 
 ## core-party [core]
 A friend's birthday party is going well. It's nearly midnight. What are you doing right now?
@@ -195,7 +194,6 @@ A friend's birthday party is going well. It's nearly midnight. What are you doin
 - kitchen | Deep in one long conversation in the kitchen | terse -0.5, speed -0.3, solitary -0.5
 - host | Introducing two people who should meet | earnest 0.4, solitary -0.7
 - stay | Getting a second wind. You'll be here at 2am. | speed -0.4, earnest -0.3, solitary -0.3
-unlocks: leave -> follow-alone
 
 <!-- Whimsy — questions 5 and 9. They look arbitrary and are not: each
 option carries real (smaller) axis weight, and may carry a concept tag that a
@@ -298,23 +296,3 @@ Last one. Open your phone’s Notes app. What’s in there?
 - bands | Band names. Lots of band names. | rigor -0.5, earnest -0.4, solitary 0.3
 - rant | A 2,000-word rant you never sent | terse -0.6, speed -0.4
 - eggs | One note. It says “eggs.” | terse 0.3, earnest -0.4, solitary 0.4
-
-<!-- Follow-ups. Never drawn at random; only reached by the answer that
-     unlocks them.
-     Keep these off any axis nothing else covers. -->
-
-## follow-improvise [core, unlock-only]
-Earlier you abandoned the recipe. So: how did it turn out?
-
-- better | Better. It is the recipe now. | rigor -0.5, earnest -0.2, solitary 0.4
-- edible | Edible. Nobody needs the details. | terse 0.6, earnest -0.4
-- notes | Badly, but you wrote down why | rigor 0.5, earnest 0.5
-- again | Unrepeatable. You have already forgotten what you did. | rigor -0.4, terse -0.3, speed 0.5
-
-## follow-alone [core, unlock-only]
-Earlier you left without saying goodbye. Be honest about why.
-
-- spent | You were spent and the goodbye costs twenty minutes | terse 0.4, solitary 0.6
-- peak | It peaked and you wanted to keep it that way | rigor 0.3, speed 0.4, earnest -0.3
-- bit | It is a bit now. People expect it. | earnest -0.6, solitary 0.3
-- texted | You texted from the pavement outside | earnest 0.5, solitary -0.5
