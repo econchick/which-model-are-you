@@ -110,7 +110,7 @@ Your team lead hands you a big task, scheduled for the whole week. It takes you 
 ## core-room [core]
 Everyone in the meeting agrees to launch on Friday. You don't.
 
-- say | Say so plainly, once | terse 0.5, speed 0.3, earnest -0.3
+- say | Say “I don’t think we’re ready.” Just once. | terse 0.5, speed 0.3, earnest -0.3
 - risks | Come back tomorrow with a list of everything that could go wrong | rigor 0.5, speed -0.5, solitary 0.3
 - question | Go full Socrates. Ask questions until they disagree with themselves. | rigor -0.3, earnest -0.4, solitary -0.3
 - fold | Agree. It's probably fine. | speed 0.4, earnest 0.5, solitary -0.2
