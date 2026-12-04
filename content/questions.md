@@ -39,14 +39,14 @@ A message pops up: "Hey, quick question." Then [typing] Then nothing.
 - ask | Reply "Sure, what's up?" and wait | earnest 0.4, solitary -0.4
 - guess | Guess what they'll ask and answer that | rigor -0.3, speed 0.6, solitary 0.2
 - wait | Say nothing until the actual question arrives | terse 0.4, earnest -0.3, solitary 0.3
-- later | Mark unread. It is not a quick question. | rigor 0.3, terse -0.2, speed -0.5, earnest -0.1
+- later | Mark unread. It’s not a quick question. | rigor 0.3, terse -0.2, speed -0.5, earnest -0.1
 
 ## open-quick-look [opener]
-Someone sends you their slides and asks you to "just take a quick look."
+A coworker sends you their slides and asks you to "just take a quick look."
 
 - quick | Take a quick look. As asked. | rigor 0.5, terse 0.4, speed 0.3
 - everything | Look at the slides, the speaker notes, and the spreadsheet behind them | terse -0.4, speed -0.5, solitary 0.3
-- fixed | Made edits yourself. Also redid the fonts. And the color theme. | speed 0.4, earnest -0.2, solitary 0.6
+- fixed | Make edits yourself. Also redo the fonts. And the color theme. | speed 0.4, earnest -0.2, solitary 0.6
 - worried | Ask what they're actually worried about | rigor -0.5, earnest 0.3, solitary -0.3
 
 ## open-overthink [opener]
