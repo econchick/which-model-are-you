@@ -119,7 +119,7 @@ Everyone in the meeting agrees to launch on Friday. You don't.
 Explain what you do to a 10 year old.
 
 - sandwich | One perfect analogy, involving a sandwich | rigor -0.5, terse 0.2, earnest 0.3
-- first | From first principles. They're 10; they have time. | rigor 0.4, terse -0.5, speed -0.5
+- first | From first principles. They're 10. They have time. | rigor 0.4, terse -0.5, speed -0.5
 - short | "I do stuff on a computer." Done. | terse 0.7, speed 0.4
 - guess | Ask what they think you do. Their version is better. | rigor -0.2, speed -0.2, solitary -0.4
 
