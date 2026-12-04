@@ -31,6 +31,11 @@ const prose = (text) =>
     )
     .join('');
 
+/** The `[typing]` marker in a question becomes a chat bubble of animated typing dots. */
+const TYPING =
+  '<span class="typing" role="img" aria-label="typing…"><i></i><i></i><i></i></span>';
+const promptHtml = (text) => escape(text).replace(/\[typing\]/g, TYPING);
+
 /** A label that's nothing but emoji, like 🍞: it's the whole answer, so it's shown big. */
 const EMOJI_ONLY = /^(?:\p{Extended_Pictographic}|\p{Emoji_Modifier}|\u200d|\ufe0f|\s)+$/u;
 
@@ -113,7 +118,7 @@ export function renderStep({ question, index, total, copy }) {
       <div class="bubble">
         <span class="q-badge" data-lane="${index % 4}" aria-hidden="true"><b>${index + 1}</b><small>/${total}</small></span>
         <p class="sr-only">${escape(counter)}</p>
-        <h2 id="${id}" class="question-text" tabindex="-1">${escape(question.prompt)}</h2>
+        <h2 id="${id}" class="question-text" tabindex="-1">${promptHtml(question.prompt)}</h2>
       </div>
       <ul class="answers" role="radiogroup" aria-labelledby="${id}"
           style="--count:${question.options.length}">${options}</ul>

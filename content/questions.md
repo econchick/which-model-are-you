@@ -34,7 +34,7 @@ version: 28
 <!-- Openers — question 1. Easy to answer, sets the tone. -->
 
 ## open-inbox [opener]
-A message pops up: "Hey, quick question." Then the typing dots. Then nothing.
+A message pops up: "Hey, quick question." Then [typing] Then nothing.
 
 - ask | Reply "Sure, what's up?" and wait | earnest 0.4, solitary -0.4
 - guess | Guess what they'll ask and answer that | rigor -0.3, speed 0.6, solitary 0.2
