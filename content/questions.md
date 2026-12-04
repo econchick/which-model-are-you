@@ -280,7 +280,7 @@ Last one. The day is over. What closes it?
 
 - list | Tomorrow’s list, written tonight | rigor 0.42, earnest 0.3
 - one-more | One more small fix, then bed | speed -0.4, solitary 0.5
-- someone | A voice memo to your best friend, recapping everything | terse -0.4, solitary -0.7
+- someone | A group chat debate over whether today’s meeting could have been an email | terse -0.4, solitary -0.7
 - nothing | Nothing. I'm done. | terse 0.7, earnest -0.3
 
 ## close-sign-off [closer]
