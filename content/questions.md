@@ -29,7 +29,7 @@ Bump `version` whenever you edit questions (or change how they're drawn, in
 `src/core/select.js`), so old share links don't replay against a pool that
 changed under them.
 
-version: 27
+version: 28
 
 <!-- Openers — question 1. Easy to answer, sets the tone. -->
 
@@ -56,6 +56,14 @@ An online form asks for your favorite color. Underneath, in small print: "Don't 
 - define | Favorite for what, though? Walls? Cars? | rigor 0.4, terse -0.3, speed -0.6
 - lunch | Put a pin in it. Ask your colleagues at lunch. | speed -0.4, earnest 0.3, solitary -0.6
 - anyway | Type "blue", then fill the rest of the box with exceptions | rigor -0.3, speed -0.3, earnest -0.4, solitary 0.3
+
+## open-battery [opener]
+You're out all day and your phone hits 8%.
+
+- drain | Open battery settings to find out which app did this | rigor 0.5, speed -0.4, solitary 0.2
+- lowpower | Low power mode, brightness all the way down | rigor -0.3, terse 0.4, speed 0.6
+- barista | Ask the barista if they have a charger behind the counter | terse -0.2, earnest 0.3, solitary -0.6
+- die | Let it die. Nobody needs you that badly. | terse 0.3, earnest -0.5, solitary 0.4
 
 <!-- Core — the bulk of the run. These carry the most weight. -->
 
