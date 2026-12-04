@@ -126,9 +126,9 @@ Explain what you do to a 10 year old.
 ## core-profile [core]
 A friend asks you to look over their dating profile.
 
-- typos | Fix the typos. It's their profile. | rigor 0.4, terse 0.3, speed 0.3, earnest 0.3
+- typos | Just fix the typos. It’s their profile anyways. | rigor 0.4, terse 0.3, speed 0.3, earnest 0.3
 - rewrite | Rewrite it. It's great now. You'd swipe right. | rigor -0.3, earnest -0.3, solitary 0.5
-- comments | Forty comments, some of them about the photos | rigor 0.2, terse -0.6, speed -0.4
+- comments | 40 comments, some of them about the photos | rigor 0.2, terse -0.6, speed -0.4
 - interview | Sit them down and ask questions. Their answers become the profile. | rigor -0.3, speed -0.2, earnest 0.3, solitary -0.5
 
 ## core-broken [core]
