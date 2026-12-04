@@ -73,7 +73,7 @@ A friend is quitting their job to take a year off. They haven't looked at their 
 - no | "You can't afford that." Then the math. | rigor 0.3, terse 0.5, speed 0.2, earnest -0.6
 - gentle | "Love that for you! Have you thought about money at all?" | rigor -0.2, terse -0.2, earnest 0.6, solitary -0.3
 - patch | Pick up the bill whenever you're out together. Say nothing. | speed 0.3, earnest -0.2, solitary 0.6
-- memo | A twelve-tab spreadsheet titled "Some thoughts" | rigor 0.4, terse -0.7, speed -0.3
+- memo | A 12-tab spreadsheet titled "Some thoughts" | rigor 0.4, terse -0.7, speed -0.3
 
 ## core-absolutely [core]
 Mid-argument, your friend suddenly says "you're absolutely right." You were about 60% right.
