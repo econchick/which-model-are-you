@@ -29,7 +29,7 @@ Bump `version` whenever you edit questions (or change how they're drawn, in
 `src/core/select.js`), so old share links don't replay against a pool that
 changed under them.
 
-version: 23
+version: 24
 
 <!-- Openers — question 1. Easy to answer, sets the tone. -->
 
@@ -166,7 +166,7 @@ In a meeting, your manager calls your idea "load-bearing."
 ## core-rabbit-hole [core]
 It's 11pm. You open a Wikipedia article about lighthouses.
 
-- down | Keep clicking links until you hit "Philosophy." It's 3am. | speed -0.6, solitary 0.5 | tags: nocturnal
+- down | Keep clicking links until you hit "Philosophy." It's 3am. | speed -0.6, solitary 0.5
 - bookmark | Bookmark it for a version of you with more time | rigor 0.2, speed 0.4
 - share | Send it to three people immediately | terse -0.2, speed 0.4, solitary -0.7
 - bed | Close the laptop. Genuinely close it. | rigor 0.3, terse 0.5, earnest 0.3
@@ -194,7 +194,7 @@ A friend's birthday party is going well. It's nearly midnight. What are you doin
 - leave | Slipping out without saying goodbye | terse 0.4, solitary 0.7
 - kitchen | Deep in one long conversation in the kitchen | terse -0.5, speed -0.3, solitary -0.5
 - host | Introducing two people who should meet | earnest 0.4, solitary -0.7
-- stay | Getting a second wind. You'll be here at 2am. | speed -0.4, earnest -0.3, solitary -0.3 | tags: nocturnal
+- stay | Getting a second wind. You'll be here at 2am. | speed -0.4, earnest -0.3, solitary -0.3
 unlocks: leave -> follow-alone
 
 <!-- Whimsy — questions 5 and 9. They look arbitrary and are not: each
@@ -278,10 +278,10 @@ Last one. The advice you keep giving other people.
 ## close-door-close [closer]
 Last one. The day is over. What closes it?
 
-- list | Tomorrow’s list, written tonight | rigor 0.42, earnest 0.3 | tags: checklist
-- one-more | One more small fix, then bed | speed -0.4, solitary 0.5 | tags: nocturnal
-- someone | Telling someone how it went | terse -0.4, solitary -0.7
-- nothing | Nothing. It closes itself. | terse 0.7, earnest -0.3
+- list | Tomorrow’s list, written tonight | rigor 0.42, earnest 0.3
+- one-more | One more small fix, then bed | speed -0.4, solitary 0.5
+- someone | A voice memo to your best friend, recapping everything | terse -0.4, solitary -0.7
+- nothing | Nothing. I'm done. | terse 0.7, earnest -0.3
 
 ## close-sign-off [closer]
 Last one. How do you end a message?
