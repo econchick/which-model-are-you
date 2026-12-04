@@ -284,12 +284,12 @@ Last one. The day is over. What closes it?
 - nothing | Nothing. I'm done. | terse 0.7, earnest -0.3
 
 ## close-sign-off [closer]
-Last one. How do you end a message?
+Last one. How do you end a work presentation?
 
-- stop | You don't. You just stop. | terse 0.7, speed 0.3, earnest -0.3
-- offer | "Would you like me to go deeper on any of this?" | terse -0.3, earnest 0.5, solitary -0.4
-- bottom | "Bottom line:" and the whole message again, shorter | rigor 0.45, terse -0.2, earnest 0.2
-- hold | "The thing to hold onto is…" | rigor -0.45, terse -0.3, speed -0.3
+- stop | You just stop. | terse 0.7, speed 0.3, earnest -0.3
+- offer | "Does that all make sense?" | terse -0.3, earnest 0.5, solitary -0.4
+- bottom | A TL;DR slide | rigor 0.45, terse -0.2, earnest 0.2
+- hold | You don’t. Someone has to tell you you’re out of time. | rigor -0.45, terse -0.3, speed -0.3
 
 ## close-note [closer]
 Last one. You find a note you wrote to yourself a year ago.
