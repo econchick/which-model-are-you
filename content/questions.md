@@ -100,9 +100,9 @@ At family dinner, your uncle asks, "Can you pass the salt?"
 - taste | Pass it. Then ask if he's tasted it yet. | rigor -0.2, speed -0.3, earnest -0.3, solitary -0.3
 
 ## core-early [core]
-Your team lead hands you a big task, scheduled for the whole week. It takes you two hours.
+Your team lead hands you a big task, scheduled for the whole week. It takes you 2 hours.
 
-- next | Start on the next three things in the backlog | speed 0.5, solitary 0.7
+- next | Start on the next 3 things in the backlog | speed 0.5, solitary 0.7
 - writeup | Write up exactly how you did it, step by step | rigor 0.5, terse -0.5, solitary 0.4
 - tell | Tell your lead right away and ask what's next | earnest 0.4, solitary -0.5
 - quiet | Say nothing. Spend the week on something more interesting. | rigor -0.6, earnest -0.4
