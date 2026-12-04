@@ -177,7 +177,7 @@ It's 11pm. You open a Wikipedia article about lighthouses.
 - down | Keep clicking links until you hit "Philosophy." It's 3am. | speed -0.6, solitary 0.5
 - bookmark | Bookmark it for a version of you with more time | rigor 0.2, speed 0.4
 - share | Send it to three people immediately | terse -0.2, speed 0.4, solitary -0.7
-- bed | Close the laptop. Genuinely close it. | rigor 0.3, terse 0.5, earnest 0.3
+- bed | Close the laptop and go to bed. It’ll be there tomorrow. | rigor 0.3, terse 0.5, earnest 0.3
 
 ## core-long [core]
 You said the bookshelf would take an hour to assemble. It's hour three and you're only halfway.
