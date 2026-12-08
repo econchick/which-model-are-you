@@ -23,6 +23,9 @@ import { renderBurst } from '../src/ui/render.js';
 import { PREVIEW_DIR, CARD_FILE, CARD_SIZE, siteUrl, previewFor, pageHtml } from './preview-data.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+
+// How much bigger the opening screen is drawn for the card for links to the quiz.
+const HOME_ZOOM = 1.7;
 const read = (path) => readFileSync(join(ROOT, path), 'utf8');
 
 const FONTS =
@@ -216,7 +219,15 @@ async function main() {
   // Links to the quiz itself get its opening screen. The crab stays hidden.
   await withFonts(page, async () => {
     await page.goto('http://site.local/', { waitUntil: 'load' });
-    await page.addStyleTag({ content: '.crab { display: none; } .screen { animation: none; }' });
+    // Blow the opening screen up to fill the card, so the title reads at
+    // thumbnail size instead of floating in a field of pink. No Begin button:
+    // it does nothing in a picture.
+    await page.addStyleTag({
+      content: `.crab { display: none; } .screen { animation: none; }
+        main { padding: 0; }
+        .start { zoom: ${HOME_ZOOM}; grid-template-columns: auto; justify-content: center; max-width: none; min-height: ${CARD_SIZE.height / HOME_ZOOM}px; }
+        .burst { display: none; }`,
+    });
   }, 'the quiz');
   await page.screenshot({ path: join(out, CARD_FILE) });
   console.log(`  ✓ ${PREVIEW_DIR}/${CARD_FILE}\n`);
